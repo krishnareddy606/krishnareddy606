@@ -8,18 +8,21 @@ Looking for a software or AI/ML internship where I can keep learning in public.
 
 ## Projects
 
-**[sms-spam-detector](https://github.com/krishnareddy606/sms-spam-detector)** -
-Python, scikit-learn, Streamlit.
-Classifies an SMS as spam or not with TF-IDF and logistic regression, trained on
-5,171 real messages. 98.2% accuracy and 91.6% of spam caught on messages it never
-saw, with the precision/recall trade-off written up in the README.
+Both of these are live apps you can open and use right now, with no sign-up.
 
-**[movie-recommender](https://github.com/krishnareddy606/movie-recommender)** -
-Python, pandas, scikit-learn, Streamlit.
-Two recommenders over the MovieLens data: one by genre similarity, one by what
-people with similar taste rated highly. Includes an evaluation script that
-compares both against a popularity baseline - and the honest finding that the
-collaborative model only matched it.
+**[Resume vs Job Description Matcher](https://krishna-resume-matcher.streamlit.app/)** -
+[code](https://github.com/krishnareddy606/resume-jd-matcher) · Python, scikit-learn, Streamlit.
+Paste a resume and a job description, get a match score out of 100, the skills
+the job asks for that your resume does not show, and the lines to add. 119 skills
+with 383 spellings, weighted so required skills count more than nice-to-haves,
+plus TF-IDF similarity over word pairs and character n-grams. No API keys.
+
+**[Fake Job Post Detector](https://krishna-fake-job-detector.streamlit.app/)** -
+[code](https://github.com/krishnareddy606/fake-job-detector) · Python, scikit-learn, Streamlit.
+Paste a job post or a recruiter's WhatsApp message and get a risk score with the
+reasons behind it: 13 rules for the things scam posts do, plus a logistic
+regression model trained on 17,880 real postings (866 of them fraudulent).
+Precision 0.89, recall 0.83, and it explains every flag.
 
 ## Coursework
 
